@@ -1,0 +1,42 @@
+
+body {
+    background-color: lavenderblush;
+    font-family: 'Poppins',sans-serif;
+    text-align: center;
+}
+
+h1 {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: purple;
+}
+
+h3 {
+    color: purple;
+}
+
+p {
+    color: black;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid purple;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid purple;
+}
